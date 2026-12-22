@@ -24,7 +24,7 @@
     "react-native-web": "0.22.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.9",
     "babel-preset-expo": "~59.0.4"
   },
   "private": true
